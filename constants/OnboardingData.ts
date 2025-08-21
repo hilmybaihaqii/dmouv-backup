@@ -8,7 +8,7 @@ export default [
   {
     id: '2',
     title: 'Automatic Control',
-    subtitle: 'All devices Will turn on when you arrive and switch off when you leave.',
+    subtitle: 'All devices Will turn on when you arrive and switch off when you leave',
     image: require('../assets/images/lamp.png'),
   },
   {
@@ -20,7 +20,7 @@ export default [
   {
     id: '4',
     title: "Let's Get Started",
-    subtitle: 'Log in or sign up to connect and take control of your devices.',
+    subtitle: 'Log in or sign up to connect and take control of your devices',
     image: require('../assets/images/get started.png'),
   },
 ];

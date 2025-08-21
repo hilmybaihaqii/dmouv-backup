@@ -8,6 +8,7 @@ import { useRouter } from 'expo-router';
 
 const devices = [
   { id: '1', name: 'LED', icon: require('@/assets/images/led.png') },
+  { id: '2', name: 'FAN', icon: require('@/assets/images/led.png') },
 ];
 
 const userName = "TimRisetCPS";

@@ -5,13 +5,12 @@ import { Colors } from '@/constants/Colors';
 import CustomTabBar from '@/components/navigation/CustomTabBar';
 import { Image, TouchableOpacity, View, StyleSheet, Text } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { LampProvider } from '@/context/LampContext'; // <-- Impor Provider
+import { LampProvider } from '@/context/LampContext';
 
 export default function TabLayout() {
   const insets = useSafeAreaInsets();
   
   return (
-    // Bungkus semua tab dengan LampProvider
     <LampProvider>
       <Tabs
         tabBar={props => <CustomTabBar {...props} />}

@@ -121,15 +121,15 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   memberName: {
-    fontFamily: 'Poppins-Regular',
+    fontFamily: 'Poppins-SemiBold',
     fontSize: 12,
-    color: Colors.textLight,
+    color: Colors.primary,
     textAlign: 'center',
     marginTop: 2,
   },
   memberMajor: {
     fontFamily: 'Poppins-Regular',
-    fontSize: 12,
+    fontSize: 10,
     color: Colors.textLight,
     textAlign: 'center',
   },
